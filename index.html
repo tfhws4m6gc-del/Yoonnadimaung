@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Precious Sister ❤️</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Remix Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+
+<!-- ================= NAVBAR ================= -->
+<header>
+    <div class="logo">
+        <span>✨ Only You</span>
+    </div>
+    
+    <nav>
+        <a class="active" href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#letter">Letter</a>
+        <a href="#music">Music</a>
+        <a href="#surprise">Surprise</a>
+    </nav>
+
+    <div class="theme-toggle">
+        <button id="theme-toggle-btn" class="premium-switch-btn" aria-label="Toggle Theme">
+            <span class="switch-thumb">
+                <span class="theme-icon sun-icon">☀️</span>
+                <span class="theme-icon moon-icon">🌙</span>
+            </span>
+        </button>
+    </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+    <div class="hero-left">
+        <h2>For My</h2>
+        <h1>Precious</h1>
+        <h3>Sister ❤️</h3>
+        <p>Every beautiful moment with you becomes a memory I never want to lose.</p>
+        <button class="hero-btn">
+            Explore My World <i class="ri-arrow-right-line"></i>
+        </button>
+    </div>
+    <div class="hero-right">
+        <img src="img1.jpeg" alt="Hero Image">
+    </div>
+</section>
+
+<div class="scroll-down">
+    <i class="ri-arrow-down-s-line"></i>
+</div>
+
+<!-- ================= QUICK MENU ================= -->
+<section class="quick-menu">
+    <div class="menu-card" onclick="window.location.href='#home'">
+        <div class="icon pink"><i class="ri-home-5-fill"></i></div>
+        <span>Home</span>
+    </div>
+    <div class="menu-card" onclick="window.location.href='#gallery'">
+        <div class="icon purple"><i class="ri-image-fill"></i></div>
+        <span>Gallery</span>
+    </div>
+    <div class="menu-card" onclick="window.location.href='#timeline'">
+        <div class="icon blue"><i class="ri-calendar-fill"></i></div>
+        <span>Timeline</span>
+    </div>
+    <div class="menu-card" onclick="window.location.href='#letter'">
+        <div class="icon red"><i class="ri-mail-heart-fill"></i></div>
+        <span>Letter</span>
+    </div>
+    <div class="menu-card" onclick="window.location.href='#music'">
+        <div class="icon green"><i class="ri-music-2-fill"></i></div>
+        <span>Music</span>
+    </div>
+    <div class="menu-card" onclick="window.location.href='#surprise'">
+        <div class="icon orange"><i class="ri-gift-fill"></i></div>
+        <span>Surprise</span>
+    </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="gallery-section">
+    <h2>🌸 Our Memories 🌸</h2>
+    <p>Every picture tells a beautiful story.</p>
+    <div class="gallery">
+        <div class="photo"><img src="img2.jpeg" alt="Memory 2"></div>
+        <div class="photo"><img src="img3.jpeg" alt="Memory 3"></div>
+        <div class="photo"><img src="img4.jpeg" alt="Memory 4"></div>
+        <div class="photo"><img src="img5.jpeg" alt="Memory 5"></div>
+        <div class="photo"><img src="img6.jpeg" alt="Memory 6"></div>
+        <div class="photo"><img src="img7.jpeg" alt="Memory 7"></div>
+    </div>
+    <button class="view-btn">View All Photos</button>
+</section>
+
+<!-- ================= TIMELINE ================= -->
+<section id="timeline" class="timeline-section">
+    <h2>⏳ Our Journey</h2>
+    <p class="timeline-subtitle">Every moment is a beautiful memory.</p>
+    
+    <div class="timeline-container">
+        <!-- 2024 ခုနှစ်အတွက် ကတ် -->
+        <div class="timeline-item">
+            <div class="timeline-dot">
+                <img src="img16.jpeg" alt="2024">
+            </div>
+            <div class="timeline-content">
+                <h3>2024</h3>
+                <p class="timeline-tag">First Meeting</p>
+                <p>This is where our story began.</p>
+            </div>
+        </div>
+
+        <!-- 2025 ခုနှစ်အတွက် ကတ် -->
+        <div class="timeline-item">
+            <div class="timeline-dot">
+                <img src="img14.jpeg" alt="2025">
+            </div>
+            <div class="timeline-content">
+                <h3>2025</h3>
+                <p class="timeline-tag">Happy Memories</p>
+                <p>Smiles, laughter and unforgettable moments.</p>
+            </div>
+        </div>
+
+        <!-- 2026 ခုနှစ်အတွက် ကတ် -->
+        <div class="timeline-item">
+            <div class="timeline-dot">
+                <img src="img13.jpeg" alt="2026">
+            </div>
+            <div class="timeline-content">
+                <h3>2026</h3>
+                <p class="timeline-tag">Today</p>
+                <p>Creating even more wonderful memories.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= LETTER ================= -->
+<section id="letter" class="letter-section">
+    <div class="letter-card">
+        <h2>💌 Letter For You</h2>
+        <p>A special message from my heart.</p>
+        <div class="envelope" id="openLetter">
+            <div class="envelope-top"></div>
+            <div class="envelope-body">
+                <i class="ri-heart-fill"></i>
+            </div>
+        </div>
+        <button id="letterBtn" class="open-btn">Click To Open</button>
+    </div>
+</section>
+
+<!-- ================= LETTER MODAL ================= -->
+<div class="letter-modal" id="letterModal">
+    <div class="letter-content">
+        <span class="close-letter">&times;</span>
+        <h2>Dear My Precious Sister ❤️</h2>
+        <p>
+            Thank you for always being beside me.
+            Every smile, every laugh and every memory
+            with you is priceless.
+            I hope our bond becomes stronger every year.
+            Love You Forever ❤️
+        </p>
+    </div>
+</div>
+
+<!-- ================= MUSIC ================= -->
+<section id="music">
+    <div class="music-container-premium">
+        <h2 class="music-title-top">🎵 Our Song</h2>
+        <p class="music-subtitle-top">Every melody reminds me of our beautiful memories.</p>
+
+        <div class="premium-glass-player">
+            <div class="art-wrapper">
+                <img src="img4.jpeg" alt="Song Art" class="premium-avatar">
+                <div class="pulse-ring"></div>
+            </div>
+
+            <div class="player-controls-wrapper">
+                <div class="meta-data">
+                    <h3 class="premium-song-title">❤️ My Favorite Song</h3>
+                    <p class="premium-artist">Unknown Artist</p>
+                </div>
+
+                <div class="custom-timeline">
+                    <div class="slider-container">
+                        <input type="range" id="progress" value="0" min="0" step="1">
+                    </div>
+                </div>
+
+                <div class="single-action-zone">
+                    <button id="play" class="cyber-play-btn">
+                        <i class="ri-play-fill"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<audio id="audio" src="music33.mp3"></audio>
+
+<!-- ================= FAVORITE MEMORIES ================= -->
+<section class="favorite-section">
+    <h2>📸 Favorite Memories</h2>
+    <div class="slider">
+        <img src="img8.jpeg" alt="Fav 1">
+        <img src="img9.jpeg" alt="Fav 2">
+        <img src="img12.jpeg" alt="Fav 3">
+        <img src="img2.jpeg" alt="Fav 4">
+        <img src="img4.jpeg" alt="Fav 5">
+    </div>
+</section>
+
+<!-- ================= SPECIAL SURPRISE ================= -->
+<section id="surprise">
+    <div class="surprise-container-premium">
+        <h2 class="surprise-title">🎁 Special Surprise</h2>
+        <p class="surprise-subtitle">Click the gift box to reveal your surprise (Click photos to close).</p>
+
+        <!-- 3D Gift Box Wrapper -->
+        <div class="gift-box-wrapper" id="giftBox">
+            <div class="gift-lid"></div>
+            <div class="gift-box-body">
+                <div class="gift-ribbon"></div>
+            </div>
+        </div>
+
+        <!-- နှိပ်လိုက်ရင် ပုံလှလှ ၃ ပုံ ထွက်လာမယ့်နေရာ -->
+        <div class="romantic-gallery-reveal" id="surpriseGallery">
+            <div class="romantic-photo card-left">
+                <img src="img3.jpeg" alt="Surprise 1">
+            </div>
+            <div class="romantic-photo card-center">
+                <img src="img4.jpeg" alt="Surprise 2">
+            </div>
+            <div class="romantic-photo card-right">
+                <img src="img5.jpeg" alt="Surprise 3">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= THANK YOU ================= -->
+<section class="thank-section">
+    <h2>Thank You 💜</h2>
+    <p>
+        Thank you for visiting my website.
+        Every memory here means a lot to me.
+        I hope this little website brings a smile to your face.
+    </p>
+    <button class="celebrate-btn">Celebrate 🎉</button>
+</section>
+
+<!-- ================= FLOATING BUTTON ================= -->
+<button class="scroll-top" id="scrollTop">
+    <i class="ri-arrow-up-line"></i>
+</button>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>❤️ Made With Love By Me | © 2026</p>
+    <div class="footer-icons-container">
+        <div class="custom-icon-circle">
+            <img src="tiktok.jpeg" alt="Icon 1">
+        </div>
+        <div class="custom-icon-circle">
+            <img src="messsanger.jpeg" alt="Icon 2">
+        </div>
+        <div class="custom-icon-circle">
+            <img src="instagram.jpeg" alt="Icon 3">
+        </div>
+        <div class="custom-icon-circle">
+            <img src="facebook.jpeg" alt="Icon 4">
+        </div>
+    </div>
+</footer>
+
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
